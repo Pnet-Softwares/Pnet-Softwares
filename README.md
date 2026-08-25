@@ -1,482 +1,178 @@
+<p align="center">
+  <img src="assets/pnet-banner.png" width="100%" alt="PNET Softwares">
+</p>
+
 <div align="center">
 
 # ⚡ PNET SOFTWARES
 
 ### `SOFTWARE • AUTOMAÇÃO • GAMING • TECNOLOGIA`
 
-**Criamos ferramentas para transformar processos complexos em experiências simples.**
+![Status](https://img.shields.io/badge/PNET-ONLINE-22c55e?style=for-the-badge)
+![Build](https://img.shields.io/badge/BUILD-IN%20PROGRESS-f97316?style=for-the-badge)
+![Gaming](https://img.shields.io/badge/COUNTER--STRIKE-1.6%20→%202-ef4444?style=for-the-badge)
 
-```text
-╔════════════════════════════════════════════════════════════╗
-║              PNET // CENTRAL DE CONTROLE                  ║
-╠════════════════════════════════════════════════════════════╣
-║  CORE             ● ONLINE                                ║
-║  DESENVOLVIMENTO  ● ATIVO                                 ║
-║  CS 1.6           ● CONECTADO                             ║
-║  PNET CONTROL     ● EM DESENVOLVIMENTO                    ║
-║  CS2              ◌ PRÓXIMA GERAÇÃO                      ║
-╚════════════════════════════════════════════════════════════╝
-```
+**Transformamos ideias e problemas reais em software.**
 
-### `> PLAY // BUILD // AUTOMATE // EVOLVE`
+`BUILD` • `TEST` • `DEPLOY` • `PLAY` • `EVOLVE`
 
 </div>
 
 ---
 
-# `01 // QUEM SOMOS`
+## 🚀 Sobre a PNET Softwares
 
-A **PNET Softwares** é o núcleo de tecnologia e desenvolvimento da PNET.
+A **PNET Softwares** é o núcleo de desenvolvimento e tecnologia da PNET.
 
-Criamos **softwares, plugins, automações e plataformas** a partir de
-problemas e necessidades reais.
+Criamos softwares, automações e ferramentas próprias, explorando desde soluções para o dia a dia até sistemas completos para **gaming e gerenciamento de servidores**.
 
-Parte da nossa tecnologia nasceu dentro do universo de servidores e
-campeonatos de Counter-Strike, mas o objetivo da PNET Softwares vai além:
-
-> **Construir produtos úteis, simples de utilizar e capazes de transformar processos manuais em sistemas inteligentes.**
-
-Hoje nossos projetos estão divididos em dois grandes ecossistemas:
-
-```text
-PNET SOFTWARES
-│
-├── 🎮 PNET GAMING
-│   └── Servidores, partidas, campeonatos e estatísticas
-│
-└── 🧪 PNET SOFTWARE LAB
-    └── Ferramentas, produtividade e automação
-```
+> 💡 **Se existe um problema, provavelmente existe uma forma de automatizá-lo.**
 
 ---
 
-# `02 // PNET GAMING`
+## 🎮 PNET GAMING
 
-## 🎮 Tecnologia para servidores e campeonatos
+Estamos construindo uma infraestrutura própria para transformar a forma como servidores e partidas de **Counter-Strike** são administrados.
 
-Estamos construindo uma infraestrutura capaz de conectar o
-**servidor do jogo diretamente a uma plataforma web**.
-
-```text
-                 ┌───────────────────┐
-                 │   PNET CONTROL    │
-                 │    PAINEL WEB     │
-                 └─────────┬─────────┘
-                           │
-                           ▼
-                    ┌─────────────┐
-                    │  PNET API   │
-                    └──────┬──────┘
-                           │
-              ┌────────────┼────────────┐
-              │            │            │
-              ▼            ▼            ▼
-          PARTIDAS     ESTATÍSTICAS  AUTOMAÇÕES
-              │            │            │
-              └────────────┼────────────┘
-                           │
-                           ▼
-                    GAME ADAPTER
-                           │
-                ┌──────────┴──────────┐
-                ▼                     ▼
-             CS 1.6                  CS2
-          AMX Mod X/Pawn      CounterStrikeSharp/C#
-```
-
-A ideia é permitir que toda a operação seja realizada através de uma
-**Central de Controle**, sem depender de comandos manuais no console.
-
----
-
-# `03 // PNET CONTROL`
-
-O **PNET Control** é a central de gerenciamento dos servidores.
-
-```text
-┌──────────────────── SERVER STATUS ────────────────────┐
-│                                                      │
-│  SERVIDOR       ● ONLINE                             │
-│  MAPA           de_dust2                             │
-│  JOGADORES      10 / 10                              │
-│  PARTIDA        ● AO VIVO                            │
-│  API            ● CONECTADA                          │
-│  PLUGIN         ● CONECTADO                          │
-│                                                      │
-└──────────────────────────────────────────────────────┘
-```
-
-Através do painel será possível controlar:
-
-### 🖥️ Servidor
-
-`Start` • `Stop` • `Restart` • `Mapa` • `Senha` • `RCON`
-
-### 👥 Jogadores
-
-`Lista de jogadores` • `Kick` • `Times` • `SPEC` • `Bots` • `Capitães`
-
-### 🏆 Partidas
-
-`Criar partida` • `Configurar times` • `Round de pistola` • `Pausas` • `Regras`
-
-### 📡 Monitoramento
-
-`Logs` • `Kill Feed` • `Eventos` • `Rounds` • `Status da API`
-
-O objetivo é transformar a administração de um servidor em uma
-experiência visual e acessível.
-
----
-
-# `04 // PNET MATCH`
-
-O **PNET Match** é responsável pela automação das partidas competitivas.
-
-```text
-CONFIGURAÇÃO
-      │
-      ▼
-DEFINIÇÃO DOS TIMES
-      │
-      ▼
-ESCOLHA DOS CAPITÃES
-      │
-      ▼
-ROUND DE PISTOLA
-      │
-      ▼
-ESCOLHA CT / TR
-      │
-      ▼
-PARTIDA
-      │
-      ▼
-TROCA DE LADOS
-      │
-      ▼
-RESULTADO
-```
-
-A proposta é permitir que uma partida possa acontecer com o mínimo
-possível de intervenção administrativa.
-
----
-
-# `05 // PNET PAUSE`
-
-Sistema responsável pelas pausas competitivas.
-
-```text
-TIME SOLICITA
-      ↓
-PLUGIN VALIDA
-      ↓
-ROUND É PAUSADO
-      ↓
-CRONÔMETRO
-      ↓
-PARTIDA CONTINUA
-```
-
-Permite controlar:
-
-- Quantidade de pausas por time
-- Tempo máximo
-- Permissões
-- Estado da partida
-- Retorno automático ao jogo
-
----
-
-# `06 // PNET STATS`
-
-O **PNET Stats** transforma acontecimentos dentro do servidor em dados.
-
-### Jogadores
-
-`Kills` • `Deaths` • `Assists` • `Damage` • `Rating`
-
-### Partida
-
-`Rounds` • `Placar` • `Eventos` • `Kill Feed` • `Timeline`
-
-```text
-EVENTO NO SERVIDOR
-        │
-        ▼
-    PNET STATS
-        │
-        ▼
-     PNET API
-        │
-        ▼
-     DATABASE
-        │
-        ▼
- SITE / DASHBOARD
-```
-
-Isso abre espaço para estatísticas em tempo real, histórico de partidas,
-ranking de jogadores e acompanhamento de campeonatos.
-
----
-
-# `07 // UMA ARQUITETURA, VÁRIOS JOGOS`
-
-Um dos princípios da PNET é não construir uma plataforma presa ao
-Counter-Strike 1.6.
-
-```text
-CS 1.6
-   │
-   ▼
-ADAPTADOR AMX MOD X
-   │
-   │
-   ├────────────► PNET API ◄────────────┐
-   │                                    │
-                                        │
-                              ADAPTADOR CS2
-                                        ▲
-                                        │
-                                       CS2
-```
-
-A **PNET API, banco de dados e painel** são projetados de forma
-independente do jogo.
-
-Hoje:
-
-**Counter-Strike 1.6 + AMX Mod X + Pawn**
-
-A próxima geração:
-
-**Counter-Strike 2 + CounterStrikeSharp + C#**
-
-O jogo muda.
-
-### A plataforma continua.
-
----
-
-# `08 // VISÃO DA PLATAFORMA`
-
-O que começou como tecnologia interna da PNET está sendo pensado para
-evoluir para uma plataforma capaz de atender outras comunidades.
-
-```text
-COMUNIDADE A ──┐
-               │
-COMUNIDADE B ──┼────► PNET PLATFORM
-               │
-COMUNIDADE C ──┘
-```
-
-Cada comunidade poderá conectar seus servidores à infraestrutura PNET.
-
-Entre as possibilidades:
-
-`Multi-servidor`
-
-`Automação de partidas`
-
-`Gestão de campeonatos`
-
-`Estatísticas`
-
-`Histórico de partidas`
-
-`Gerenciamento de jogadores`
-
-`Aluguel de servidores`
-
-`Controle automático de acesso`
-
-`APIs e integrações`
-
----
-
-# `09 // PNET SOFTWARE LAB`
-
-## 🧪 Nem tudo é Counter-Strike.
-
-O **PNET Software Lab** reúne projetos independentes criados para
-produtividade, automação e solução de problemas do cotidiano.
-
-```text
-┌──────────────── PNET SOFTWARE LAB ────────────────┐
-│                                                  │
-│  📸 CapTura       ● ATIVO                        │
-│                                                  │
-│  🛡️ Guardian      ● EM DESENVOLVIMENTO           │
-│                                                  │
-│  📋 Clip Flow     ● EM DESENVOLVIMENTO           │
-│                                                  │
-│  🧰 Gadgets       ● LAB                          │
-│                                                  │
-└──────────────────────────────────────────────────┘
-```
-
----
-
-## 📸 `CapTura`
-
-Ferramenta para tornar a captura de tela no Windows mais rápida e
-prática.
-
-```text
-ATALHO
-   ↓
-CAPTURA
-   ↓
-EDIÇÃO
-   ↓
-RESULTADO
-```
-
-Pode funcionar como aplicativo instalado, versão portátil ou diretamente
-no ambiente de desenvolvimento.
-
-> **Capturar o que importa sem interromper o fluxo de trabalho.**
-
----
-
-## 🛡️ `Guardian`
-
-Projeto da PNET Software Lab voltado para **monitoramento, controle e
-automação**.
-
-```text
-GUARDIAN
-   │
-   ├── MONITORAMENTO
-   ├── CONTROLE
-   └── AUTOMAÇÃO
-```
-
----
-
-## 📋 `Clip Flow`
-
-Projeto focado em tornar fluxos de informação mais rápidos e práticos.
-
-```text
-ENTRADA
-   ↓
-CLIP FLOW
-   ↓
-PROCESSAMENTO
-   ↓
-SAÍDA
-```
-
-A ideia é reduzir etapas repetitivas entre receber uma informação,
-trabalhar com ela e utilizá-la.
-
----
-
-## 🧰 `Gadgets`
-
-O laboratório de pequenas ferramentas da PNET.
-
-```text
-PROBLEMA
-   ↓
-FERRAMENTA
-   ↓
-SOLUÇÃO
-```
-
-Projetos menores não precisam resolver problemas pequenos.
-
-**A ideia é simples: construir exatamente a ferramenta que está faltando.**
-
----
-
-# `10 // TECNOLOGIAS`
-
-```text
-🎮 GAMING
-Pawn • AMX Mod X • HLDS • Counter-Strike 1.6
-
-⚡ NEXT GEN
-C# • CounterStrikeSharp • Counter-Strike 2
-
-🌐 WEB & BACKEND
-JavaScript • TypeScript • Node.js • REST API
-
-🗄️ DATA
-SQL • Supabase
-
-🖥️ DESKTOP
-Python • Windows
-
-⚙️ INFRA
-Git • GitHub • APIs • Server Automation
-```
-
----
-
-# `11 // ROADMAP`
-
-```text
-CS 1.6 CORE        ██████████████████████████  ● ATIVO
-
-PNET MATCH         ████████████████████████░░  ● ATIVO
-
-PNET CONTROL       █████████████████████░░░░░  ● DEV
-
-PNET STATS         ███████████████░░░░░░░░░░░  ● DEV
-
-PNET API           █████████████░░░░░░░░░░░░░  ● DEV
-
-MULTI SERVER       ████████░░░░░░░░░░░░░░░░░░  ◌ FUTURO
-
-CS2                ████░░░░░░░░░░░░░░░░░░░░░░  ◌ FUTURO
-```
-
----
-
-# `12 // NOSSA IDEIA`
-
-Não queremos desenvolver software simplesmente porque podemos.
-
-Queremos desenvolver porque existe **um problema que pode ser resolvido
-melhor com tecnologia.**
-
-```text
-PROBLEMA
-    ↓
-IDEIA
-    ↓
-CÓDIGO
-    ↓
-AUTOMAÇÃO
-    ↓
-PRODUTO
-```
+O projeto nasceu no clássico **Counter-Strike 1.6**, mas sua arquitetura está sendo desenvolvida pensando também na próxima geração com **Counter-Strike 2**.
 
 <div align="center">
 
+### 🎮 GAME SERVER
+↓
+### ⚡ PNET CONTROL
+↓
+### 🔌 API
+↓
+### 🖥️ CONTROL CENTER
+↓
+### 📊 MATCH DATA
+
+`COUNTER-STRIKE 1.6` ━━━━━━━━► `COUNTER-STRIKE 2`
+
+</div>
+
 ---
 
-# ⚡ PNET SOFTWARES
+## ⚡ PNET CONTROL
+
+O **PNET Control** é nossa plataforma para gerenciamento de servidores e partidas.
+
+A ideia é substituir comandos, configurações manuais e processos complicados por uma experiência centralizada e visual.
+
+### Atualmente trabalhando em:
+
+- 🎮 Controle do servidor
+- 👥 Gerenciamento de jogadores
+- 👑 Sistema de capitães
+- 🔀 Formação manual ou aleatória de times
+- 🔫 Round de pistola automatizado
+- 🔄 Troca automática de lados
+- ⏸️ Sistema de pausas
+- 🤖 Gerenciamento de bots
+- 🏆 Controle de partidas
+- 📊 Estatísticas em tempo real
+- 🌐 Painel administrativo
+- 🔌 Comunicação servidor ↔ API
+- 📡 Integração com aplicações externas
+
+**Hoje:** Counter-Strike 1.6  
+**Próxima geração:** Counter-Strike 2
+
+---
+
+## 🧪 PNET LAB
+
+Nem tudo aqui precisa começar como um grande sistema.
+
+Algumas ideias começam como uma ferramenta simples.
+
+E algumas acabam virando algo muito maior.
+
+| | Projeto | Missão | Status |
+| :---: | :--- | :--- | :---: |
+| 🎮 | **PNET Control** | Gerenciamento de servidores e partidas | 🚧 DEV |
+| 🛡️ | **Guardian** | Monitoramento e proteção | 🟢 ONLINE |
+| 🎬 | **Clip Flow** | Organização e fluxo de clips | 🟢 ONLINE |
+| 📸 | **CapTura** | Captura de tela simples e eficiente | 🟢 ONLINE |
+| 🧩 | **Gadgets** | Pequenas ferramentas para problemas reais | 🔧 LAB |
+
+---
+
+## 🛠️ STACK
+
+<div align="center">
+
+![JavaScript](https://img.shields.io/badge/JavaScript-111111?style=for-the-badge&logo=javascript)
+![Node.js](https://img.shields.io/badge/Node.js-111111?style=for-the-badge&logo=node.js)
+![Python](https://img.shields.io/badge/Python-111111?style=for-the-badge&logo=python)
+![C#](https://img.shields.io/badge/C%23-111111?style=for-the-badge&logo=csharp)
+![HTML5](https://img.shields.io/badge/HTML5-111111?style=for-the-badge&logo=html5)
+![CSS3](https://img.shields.io/badge/CSS3-111111?style=for-the-badge&logo=css3)
+![Git](https://img.shields.io/badge/Git-111111?style=for-the-badge&logo=git)
+![GitHub](https://img.shields.io/badge/GitHub-111111?style=for-the-badge&logo=github)
+![Supabase](https://img.shields.io/badge/Supabase-111111?style=for-the-badge&logo=supabase)
+
+</div>
+
+Também fazem parte do nosso ambiente:
+
+`Pawn` • `AMX Mod X` • `HLDS` • `REST API` • `WebSocket` • `CS 1.6` • `CS2`
+
+---
+
+## 🧠 NOSSA IDEIA
 
 ```text
-╔══════════════════════════════════════════════════════╗
-║                 SYSTEM STATUS                      ║
-╠══════════════════════════════════════════════════════╣
-║  CORE              ● ONLINE                        ║
-║  DESENVOLVIMENTO   ● ATIVO                         ║
-║  SOFTWARE LAB      ● RUNNING                       ║
-║  PRÓXIMO PROJETO   ● CARREGANDO...                 ║
-║  IDEIAS            ∞                               ║
-╚══════════════════════════════════════════════════════╝
+PROBLEMA
+   ↓
+IDEIA
+   ↓
+PROTÓTIPO
+   ↓
+TESTE
+   ↓
+SOFTWARE
+   ↓
+EVOLUÇÃO
 ```
 
-### `PLAY // BUILD // AUTOMATE // EVOLVE`
+Não buscamos apenas escrever código.
 
-**PNET // TECNOLOGIA CONSTRUÍDA PARA RESOLVER**
+Buscamos construir ferramentas que sejam:
+
+**Simples • Úteis • Bonitas • Automatizadas • Escaláveis**
+
+---
+
+## 🔬 STATUS DO LAB
+
+```text
+PNET SYSTEM STATUS
+
+CORE .................. ONLINE
+SOFTWARE LAB .......... ONLINE
+PNET CONTROL .......... BUILDING
+AUTOMATION ............ ACTIVE
+CS 1.6 ................. CONNECTED
+CS2 .................... LOADING...
+IDEIAS MALUCAS ........ ALWAYS ON
+```
+
+---
+
+<div align="center">
+
+## ⚡ PNET SOFTWARES
+
+### BUILD SOMETHING WORTH PLAYING.
+
+**Software • Gaming • Automação • Tecnologia**
+
+`BUILD`　`TEST`　`PLAY`　`EVOLVE`
+
+<br>
+
+**PNET © 2026**
 
 </div>
